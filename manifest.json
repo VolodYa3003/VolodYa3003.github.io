@@ -1,11 +1,11 @@
 {
-    "name": "personal_saver_v1",
-    "short_name": "personal_saver_v1",
+    "name": "personal_saver",
+    "short_name": "personal_saver",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "MVP app",
+    "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
